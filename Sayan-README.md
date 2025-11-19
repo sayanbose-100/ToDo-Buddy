@@ -23,13 +23,6 @@ ToDo Buddy is a lightweight and intuitive task management system designed to hel
 - 💾 **Saving the Tasks**
 
 ## Tech Stack🧑‍💻
-### Frontend
-
-![React](https://img.shields.io/badge/REACT-blue)
-![Vite](https://img.shields.io/badge/VITE-yellow)
-![Tailwind](https://img.shields.io/badge/TAILWIND-lightblue)
-![Axios](https://img.shields.io/badge/AXIOS-orange)
-![ReactRouter](https://img.shields.io/badge/REACT_ROUTER-red)
 
 ### Backend
 
@@ -40,20 +33,6 @@ ToDo Buddy is a lightweight and intuitive task management system designed to hel
 ## Project Structure🧩
 ```
 todo-buddy/
-│
-├── frontend/
-│   ├── public/
-│   │   └── index.html
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── TaskItem.jsx
-│   │   │   ├── TaskList.jsx
-│   │   │   └── AddTaskForm.jsx
-│   │   ├── pages/
-│   │   │   └── Home.jsx
-│   │   ├── App.jsx
-│   │   └── index.jsx
-│   └── package.json
 │
 ├── backend/
 │   ├── src/
@@ -90,26 +69,15 @@ git clone https://github.com/sayanbose-100/todoBuddy.git
 ```bash
 cd <path_to_the_folder>/todoBuddy
 ```
-4. First install all the dependencies for the Frontend (Client)
+4. Navigate to the backend folder
 ```bash
-cd frontend
-npm i
+cd backend
 ```
-5. After all the dependencies are installed correctly, run the following command
-```bash
-npm run dev
-
-# your frontend app should start in localhost:4700
-```
-6. Navigate to the backend folder
-```bash
-cd ../backend
-```
-7. Install the dependencies for the backend
+5. Install the dependencies for the backend
 ```bash
 npm i
 ```
-8. After installing, run the following command
+6. After installing, run the following command
 ```bash
 npm run start
 
@@ -159,6 +127,5 @@ npm run start
 Some common issues that might occur
 - While running the MySQL, it might prompt that port **3306** is already in ***use***.
     - Check the services running in your machine and close the service running in that port
-- Make sure the frontend and backend is not running on the same port, otherwise the application will throw an error while running the frontend and backend.
 - While connecting the backend with your database
     - check the username, password and the database, wrong credentials would fail to connect to the database. 
