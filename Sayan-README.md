@@ -5,12 +5,12 @@
 ![Status](https://img.shields.io/badge/status-v1.0.1-brightgreen)
 
 ## 📒 Table of Contents
-- [Overview](#overview📌)
-- [Features](#features⚙️)
-- [Tech Stack](#tech-stack🧑‍💻)
-- [Project Structure](#project-structure🧩)
-- [Getting Started](#getting-started👟)
-- [Common Issues](#common-issues❗)
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Common Issues](#common-issues)
 ---
 ## Overview📌
 ToDo Buddy is a lightweight and intuitive task management system designed to help users organize their daily activities efficiently. Whether it's personal tasks, work items, or reminders, ToDo Buddy provides a clean and minimal interface where users can create, categorize, update, and track their tasks.
